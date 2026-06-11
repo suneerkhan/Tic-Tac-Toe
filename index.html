@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="win-overlay" id="winOverlay">
+    <div class="win-emoji" id="winEmoji">🌊</div>
+    <div class="win-title" id="winTitle">Player X Wins!</div>
+    <div class="win-sub" id="winSub">The tide has turned</div>
+    <button class="overlay-btn" id="overlayBtn">↺ Play Again</button>
+  </div>
+
+  <div class="bubbles" id="bubbles"></div>
+
+  <div class="container">
+
+    <header>
+      <div class="title-group">
+        <h1>Tic Tac Toe</h1>
+      </div>
+      <p class="subtitle"> Deep tide </p>
+    </header>
+
+    <div class="turn-indicator" id="turnIndicator">
+      <span class="dot" id="turnDot"></span>
+      <span id="turnText">Player X's Turn</span>
+    </div>
+
+    <div class="scoreboard">
+      <div class="score-card x-card">
+        <span class="score-label">Player X</span>
+        <span class="score-value" id="scoreX">0</span>
+      </div>
+      <div class="score-card draw-card">
+        <span class="score-label">Draws</span>
+        <span class="score-value" id="scoreDraw">0</span>
+      </div>
+      <div class="score-card o-card">
+        <span class="score-label">Player O</span>
+        <span class="score-value" id="scoreO">0</span>
+      </div>
+    </div>
+
+    <div class="board" id="board">
+      <div class="cell" data-index="0"></div>
+      <div class="cell" data-index="1"></div>
+      <div class="cell" data-index="2"></div>
+      <div class="cell" data-index="3"></div>
+      <div class="cell" data-index="4"></div>
+      <div class="cell" data-index="5"></div>
+      <div class="cell" data-index="6"></div>
+      <div class="cell" data-index="7"></div>
+      <div class="cell" data-index="8"></div>
+    </div>
+
+    <div class="message-box" id="messageBox" style="display:none;">
+      <span id="messageText"></span>
+    </div>
+
+    <button class="restart-btn" id="restartBtn">
+      ↺ Restart Game
+    </button>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
