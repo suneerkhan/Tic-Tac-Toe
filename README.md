@@ -3,7 +3,7 @@
 A clean, classic **Tic Tac Toe** game built with vanilla HTML, CSS, and JavaScript — playable right in the browser. No frameworks, no dependencies, just pure web fundamentals.
 
 ---## 🌐 Live Demo
-👉 [Play Now on GitHub Pages](https://suneerkhan.github.io/deep-tide-tictactoe)
+👉 [Play Now on GitHub Pages](https://suneerkhan.github.io/Tic-Tac-Toe/)
 
 
 ## 🚀 Features
